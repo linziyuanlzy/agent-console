@@ -1,0 +1,14 @@
+{
+  "name": "agent-console",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace @agent-console/api run dev",
+    "build:api": "npm --workspace @agent-console/api run build",
+    "start:api": "npm --workspace @agent-console/api run start"
+  }
+}

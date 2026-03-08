@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# builds
+apps/*/dist/
+apps/web/.next/
+
+# local runtime env
+.env
+.env.local
+.env.runtime
+
+# logs and reports
+reports/
+
+# macOS
+.DS_Store
+
+# misc
+coverage/
+*.tmp
