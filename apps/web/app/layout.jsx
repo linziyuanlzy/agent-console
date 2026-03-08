@@ -3,8 +3,8 @@ import Sidebar from "../components/Sidebar";
 import LockGate from "../components/LockGate";
 
 export const metadata = {
-  title: "Agent Console",
-  description: "Local multi-agent operations cockpit",
+  title: "OpenClaw Agents Console",
+  description: "Local OpenClaw multi-agent operations console",
 };
 
 export default function RootLayout({ children }) {

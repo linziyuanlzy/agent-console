@@ -48,7 +48,7 @@ export default function Sidebar() {
         >
           ☰
         </button>
-        <div className="topbar-title">⚡ Agent Console</div>
+        <div className="topbar-title">⚡ OpenClaw Console</div>
         <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
           <button className="menu-btn" style={{ width: 36, height: 30, fontSize: 11 }} onClick={() => localStorage.setItem("agent-console-lang", "zh") || location.reload()}>中</button>
           <button className="menu-btn" style={{ width: 36, height: 30, fontSize: 11 }} onClick={() => localStorage.setItem("agent-console-lang", "en") || location.reload()}>EN</button>
@@ -57,7 +57,7 @@ export default function Sidebar() {
       </header>
 
       <aside className={`sidebar ${open ? "open" : ""}`} id="sidebar-nav">
-        <div className="brand">⚡ Agent Console</div>
+        <div className="brand">⚡ OpenClaw Console</div>
         <nav className="nav">
           {items.map((it) => (
             <Link

@@ -1,7 +1,7 @@
 export const openapi = {
   openapi: "3.1.0",
   info: {
-    title: "Agent Console API",
+    title: "OpenClaw Agents Console API",
     version: "0.1.0",
   },
   paths: {

@@ -46,7 +46,7 @@ await registerRoutes(app);
 
 app.listen({ host: config.HOST, port: config.PORT })
   .then((address) => {
-    app.log.info(`Agent Console API listening on ${address}`);
+    app.log.info(`OpenClaw Agents Console API listening on ${address}`);
   })
   .catch((err) => {
     app.log.error(err);

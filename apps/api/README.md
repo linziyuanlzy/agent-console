@@ -1,9 +1,9 @@
-# Agent Console API
+# OpenClaw Agents Console API
 
 ## Start
 
 ```bash
-cd /path/to/agent-console
+cd /path/to/openclaw-agents-console
 cp .env.example .env.runtime   # optional
 npm install
 JWT_TOKEN=replace-with-strong-token npm --workspace @agent-console/api run dev
